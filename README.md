@@ -48,7 +48,7 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Ricardo6814&amp;show_icons=true&amp;hide_border=true&amp;bg_color=111111&amp;title_color=FFFFFF&amp;icon_color=D9D9D9&amp;text_color=F5F5F5&amp;include_all_commits=true" width="49%" alt="Estatísticas públicas do GitHub" />
-  <img src="https://streak-stats.demolab.com/?user=Ricardo6814&amp;hide_border=true&amp;background=111111&amp;ring=FFFFFF&amp;fire=D9D9D9&amp;currStreakLabel=FFFFFF&amp;sideLabels=B7B7B7&amp;currStreakNum=F5F5F5&amp;sideNums=F5F5F5&amp;dates=B7B7B7" width="49%" alt="Sequência de contribuições no GitHub" />
+  <img src="https://streak-stats.demolab.com/?user=Ricardo6814&amp;hide_border=true&amp;background=111111&amp;ring=FFFFFF&amp;fire=FF8C00&amp;currStreakLabel=FFFFFF&amp;sideLabels=B7B7B7&amp;currStreakNum=F5F5F5&amp;sideNums=F5F5F5&amp;dates=B7B7B7" width="49%" alt="Sequência de contribuições no GitHub" />
 </p>
 
 ## `FEATURED PROJECTS & SYSTEMS`
@@ -65,10 +65,6 @@
 - **Caldas Tech:** soluções digitais, automação e ferramentas para suporte técnico.
 - **Table Flow:** gestão de operações para restaurantes.
 - **Homelab:** laboratório de infraestrutura, virtualização, redes e implantação de aplicações.
-
-<p align="center">
-  <img src="./assets/connect.svg?v=2" alt="Conecte-se com Ricardo Oliveira" width="100%" />
-</p>
 
 <p align="center">
   <a href="https://github.com/Ricardo6814"><img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
